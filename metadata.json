@@ -1,0 +1,5 @@
+{
+  "name": "TruthCheck AI: Offline News Verifier",
+  "description": "An offline, multilingual fake news detection tool. It uses a simulated machine learning model trained on a Kaggle dataset to classify news articles as 'Real' or 'Fake' without needing an internet connection or API keys.",
+  "requestFramePermissions": []
+}
